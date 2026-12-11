@@ -9,11 +9,11 @@ I am a Flutter Developer with 1.5 years of experience building android and ios a
 - Open to flutter developer roles
 
 ## Tech stack
-**Languages:** Dart, Kotlin, C++, C# ··
-**Framework:** Flutter··
-**Tools:** GitHub, Figma, Trello, Android Studio, VS Code··
-**Backend:** Firebase (Auth, Database), Supabase (Auth, OAuth, Database, Storage)··
-**State Management:** Provider, Riverpod
+- Languages: Dart, Kotlin, C++, C#
+- Framework: Flutter
+- Tools: GitHub, Figma, Trello, Android Studio, VS Code
+- Backend: Firebase (Auth, Database), Supabase (Auth, OAuth, Database, Storage)
+- State Management:** Provider, Riverpod
 
 ## Currently
 - Building: Final Year Project [An offline mobile integrated model with AI Agent for running android tasks with proper recovery and checkpoints saving]
